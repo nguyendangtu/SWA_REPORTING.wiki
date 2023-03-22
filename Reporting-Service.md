@@ -1,7 +1,7 @@
 ## Objective
 Get data from another server and generate report and show it on graph chart or generate file CSV.
 
-## Main function
+## Main functions
 1. Filter the data by topic name, start date time, end date time
 2. Generate report by showing on chart
 3. Generate report in file CSV
