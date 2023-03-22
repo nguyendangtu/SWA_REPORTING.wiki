@@ -7,7 +7,8 @@ Get data from another server and generate report and show it on graph chart or g
 3. Generate report in file CSV
 
 ## Software architecture
-![Picture1](https://user-images.githubusercontent.com/118146780/227041838-aef2e9d2-92e6-4744-aba5-7b1165ecd90b.png)
+![MicrosoftTeams-image](https://user-images.githubusercontent.com/118146780/227043494-12e83a59-fe30-47cf-b817-3a7bdd07d8a4.png)
+
 
 
 ## Class diagram
