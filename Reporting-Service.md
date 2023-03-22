@@ -10,12 +10,15 @@ Get data from another server and generate report and show it on graph chart or g
 ![MicrosoftTeams-image](https://user-images.githubusercontent.com/118146780/227043494-12e83a59-fe30-47cf-b817-3a7bdd07d8a4.png)
 
 
-
 ## Class diagram
 ![Picture2](https://user-images.githubusercontent.com/118146780/227042089-2ae7108c-8f4f-4566-b4f1-4540708fc6a5.png)
 
 ## Sequence diagram
 ![Picture1 3](https://user-images.githubusercontent.com/118146780/227042172-e35dde72-8281-47dd-84b8-663723681c83.png)
+
+## API Document
+API document: http://10.200.9.75:8092/swagger-ui/index.html#/
+![Picture1 6](https://user-images.githubusercontent.com/118146780/227049808-97541102-b454-4c71-a636-63c5541a2de0.png)
 
 ## Technology applied
 #### BackEnd
