@@ -2,13 +2,14 @@
 Get data from another server and generate report and show it on graph chart or generate file CSV.
 
 
+
 ## Main functions
 1. Filter the data by topic name, start date time, end date time
 2. Generate report by showing on chart
 3. Generate report in file CSV
 
 ## Software architecture
-![Overview](https://user-images.githubusercontent.com/87224782/227086975-9f42e799-15f0-4ebc-a866-8be2532111b3.png)
+![Overview](https://user-images.githubusercontent.com/87224782/227248449-8269b5f8-5b84-4c0e-948a-595d40882ffe.png)
 
 
 
