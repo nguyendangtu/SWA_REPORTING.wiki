@@ -1,20 +1,22 @@
 ## Objective
 Get data from another server and generate report and show it on graph chart or generate file CSV.
 
+
 ## Main functions
 1. Filter the data by topic name, start date time, end date time
 2. Generate report by showing on chart
 3. Generate report in file CSV
 
 ## Software architecture
-![MicrosoftTeams-image](https://user-images.githubusercontent.com/118146780/227043494-12e83a59-fe30-47cf-b817-3a7bdd07d8a4.png)
+![Overview](https://user-images.githubusercontent.com/87224782/227086975-9f42e799-15f0-4ebc-a866-8be2532111b3.png)
+
 
 
 ## Class diagram
 ![Picture2](https://user-images.githubusercontent.com/118146780/227042089-2ae7108c-8f4f-4566-b4f1-4540708fc6a5.png)
 
 ## Sequence diagram
-![Picture1 3](https://user-images.githubusercontent.com/118146780/227042172-e35dde72-8281-47dd-84b8-663723681c83.png)
+![SequenceDiagram](https://user-images.githubusercontent.com/87224782/227087262-678054f6-4782-4b42-bc1a-e703139f08cc.png)
 
 ## API Document
 API document: http://10.200.9.75:8092/swagger-ui/index.html#/
@@ -30,5 +32,5 @@ API document: http://10.200.9.75:8092/swagger-ui/index.html#/
 #### FrontEnd
 * Angular: 15
 * Bootstrap 4
-* Webpark
+* Webpack
 * TypeScript
